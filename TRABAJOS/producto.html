@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Productos - Tienda Electrónica</title>
+    <meta name="description" content="Catálogo completo de productos electrónicos, consolas y videojuegos.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Raleway&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="bi bi-controller me-2"></i>Tienda Electrónica
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="quienes.html">Quiénes Somos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="producto.html">Productos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="row py-4">
+            <div class="col">
+                <div class="p-4 p-md-5 hero-section rounded-3">
+                    <h1 class="display-6 display-md-4 fw-bold">Nuestros Productos</h1>
+                    <p class="lead">Descubre nuestro catálogo completo de consolas, videojuegos y accesorios.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filtros -->
+        <section class="row py-4">
+            <div class="col-12">
+                <div class="ventajas-card">
+                    <h3 class="text-white h4 mb-3">Filtrar Productos</h3>
+                    <div class="row g-3">
+                        <div class="col-md-3">
+                            <select class="form-select" id="categoria">
+                                <option value="">Todas las categorías</option>
+                                <option value="consolas">Consolas</option>
+                                <option value="videojuegos">Videojuegos</option>
+                                <option value="accesorios">Accesorios</option>
+                                <option value="monitores">Monitores</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <select class="form-select" id="marca">
+                                <option value="">Todas las marcas</option>
+                                <option value="sony">Sony</option>
+                                <option value="microsoft">Microsoft</option>
+                                <option value="nintendo">Nintendo</option>
+                                <option value="ea">EA Sports</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <select class="form-select" id="precio">
+                                <option value="">Todos los precios</option>
+                                <option value="0-50000">Hasta $50.000</option>
+                                <option value="50000-100000">$50.000 - $100.000</option>
+                                <option value="100000-200000">$100.000 - $200.000</option>
+                                <option value="200000+">Más de $200.000</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <button class="btn btn-primary w-100" onclick="filtrarProductos()">Filtrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catálogo Completo -->
+        <section class="row py-4">
+            <div class="col-12 mb-4">
+                <h2 class="text-center h1 mb-3">Catálogo Completo</h2>
+                <p class="text-center inicio-card">Todos nuestros productos disponibles</p>
+            </div>
+            
+            <!-- PlayStation 5 PRO -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-nuevo">NUEVO</span>
+                    <div class="card-img-container">
+                        <img src="imag/ps5.webp" alt="PlayStation 5 PRO Digital Edition - Consola de videojuegos Sony" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">PlayStation 5 PRO Digital Edition</h3>
+                        <p class="card-text flex-grow-1">La última consola de Sony con gráficos 4K y SSD ultrárápido, versión digital</p>
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="price-tag">$729.999</span>
+                                <del class="text-muted small">$789.990</del>
+                                <span class="text-danger fw-bold">-15%</span>
+                            </div>
+                            <button class="btn btn-primary w-100">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Xbox Series X -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-oferta">OFERTA</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1693456281728-8f7b29d85303?q=80&w=500&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                             alt="Xbox Series X - Consola Microsoft gaming" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Xbox Series X</h3>
+                        <p class="card-text flex-grow-1">Potencia y rendimiento para los jugadores más exigentes.</p>
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="price-tag">$649.990</span>
+                                <del class="text-muted small">$699.990</del>
+                            </div>
+                            <button class="btn btn-primary w-100">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Monitor Gamer 240Hz -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-container">
+                        <img src="imag/81ONGauTR4L._AC_SX679_.jpg" alt="Monitor Gamer 240Hz Curvo 27 pulgadas" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Monitor Gamer 240Hz</h3>
+                        <p class="card-text flex-grow-1">Monitor curvo de 27" con 240Hz para gaming competitivo.</p>
+                        <div class="mt-auto">
+                            <span class="price-tag">$220.990</span>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- EA Sports FC 25 -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-nuevo">NUEVO</span>
+                    <div class="card-img-container">
+                        <img src="imag/portada.webp" alt="EA Sports FC 25 - Videojuego de fútbol" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">EA Sports FC 25</h3>
+                        <p class="card-text flex-grow-1">El simulador de fútbol más realista con HyperMotion2.</p>
+                        <div class="mt-auto">
+                            <span class="price-tag">$54.990</span>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Black Myth Wukong -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-container">
+                        <img src="imag/black-myth-wukong-jz9yr.webp" alt="Black Myth Wukong - Videojuego de aventura china" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Black Myth Wukong</h3>
+                        <p class="card-text flex-grow-1">Aventura épica basada en la mitología china con el Rey Mono.</p>
+                        <div class="mt-auto">
+                            <span class="price-tag">$57.058</span>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mando Inalámbrico DualSense -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-oferta">OFERTA</span>
+                    <div class="card-img-container">
+                        <img src="imag/Sony-DualSense-Edge-Wireless-Controller-for-PlayStation-5.webp" 
+                             alt="Mando Inalámbrico DualSense para PlayStation 5" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Mando Inalámbrico DualSense</h3>
+                        <p class="card-text flex-grow-1">Para PS5 con retroalimentación háptica y gatillos adaptativos.</p>
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="price-tag">$69.990</span>
+                                <del class="text-muted small">$89.990</del>
+                                <span class="text-danger fw-bold">-22%</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nintendo Switch OLED -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-nuevo">NUEVO</span>
+                    <div class="card-img-container">
+                        <img src="imag/OLED.jpg"
+                             alt="Nintendo Switch OLED" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Nintendo Switch OLED</h3>
+                        <p class="card-text flex-grow-1">Consola híbrida perfecta para gaming competitivo y familiar.</p>
+                        <div class="mt-auto">
+                            <span class="price-tag">$339.990</span>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cámara DSLR Profesional -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-container">
+                        <img src="imag/camara.jpg"
+                             alt="Cámara DSLR Profesional" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Cámara DSLR Profesional</h3>
+                        <p class="card-text flex-grow-1">Ideal para fotógrafos exigentes y creadores de contenido.</p>
+                        <div class="mt-auto">
+                            <span class="price-tag">$649.990</span>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Auriculares Gaming 7.1 -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-oferta">OFERTA</span>
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1599669454699-248893623440?q=80&w=500&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                             alt="Auriculares Gaming 7.1" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Auriculares Gaming 7.1</h3>
+                        <p class="card-text flex-grow-1">Sonido surround 7.1 con cancelación de ruido para gaming inmersivo.</p>
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="price-tag">$89.990</span>
+                                <del class="text-muted small">$119.990</del>
+                                <span class="text-danger fw-bold">-25%</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teclado Mecánico RGB -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-container">
+                        <img src="imag/teclado.webp"
+                             alt="Teclado Mecánico RGB" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Teclado Mecánico RGB</h3>
+                        <p class="card-text flex-grow-1">Teclado gaming con switches mecánicos y iluminación RGB personalizable.</p>
+                        <div class="mt-auto">
+                            <span class="price-tag">$45.990</span>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mouse Gaming Pro -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-nuevo">NUEVO</span>
+                    <div class="card-img-container">
+                        <img src="imag/mouse.jpeg" 
+                             alt="Mouse Gaming Pro" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Mouse Gaming Pro</h3>
+                        <p class="card-text flex-grow-1">Mouse ergonómico con sensor de 16,000 DPI y RGB personalizable.</p>
+                        <div class="mt-auto">
+                            <span class="price-tag">$32.990</span>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Silla Gamer Ergonómica -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                <div class="card h-100 shadow-sm position-relative">
+                    <span class="badge-oferta">OFERTA</span>
+                    <div class="card-img-container">
+                        <img src="imag/silla" 
+                             alt="Silla Gamer Ergonómica" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title h5">Silla Gamer Ergonómica</h3>
+                        <p class="card-text flex-grow-1">Silla gaming con soporte lumbar, reposacabezas y ajuste de altura.</p>
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="price-tag">$189.990</span>
+                                <del class="text-muted small">$249.990</del>
+                                <span class="text-danger fw-bold">-24%</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mt-2">Agregar al carrito 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Paginación -->
+        <section class="row py-4">
+            <div class="col-12">
+                <nav aria-label="Navegación de páginas">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Anterior</a>
+                        </li>
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item">
+                            <a class="page-link" href="#">Siguiente</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white">
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-primary h6">Tienda Electrónica</h5>
+                    <p class="inicio-card small">Tu tienda de confianza para gaming y tecnología.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-primary h6">Contacto</h5>
+                    <p class="inicio-card small mb-1"><i class="bi bi-geo-alt"></i> Av. Perez Rosales 774, Valdivia</p>
+                    <p class="inicio-card small mb-1"><i class="bi bi-phone"></i> +56 9 6809 2157</p>
+                    <p class="inicio-card small mb-1"><i class="bi bi-envelope"></i> sebastianrojasmm@gmail.com</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-primary h6">Horarios</h5>
+                    <p class="inicio-card small mb-1">Lunes a Viernes: 9:00 - 22:00</p>
+                    <p class="inicio-card small mb-1">Sábados: 11:00 - 19:00</p>
+                    <p class="inicio-card small mb-1">Domingos: Cerrado</p>
+                </div>
+            </div>
+            
+            <hr class="my-3" style="border-color: #7289da;">
+            
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0 inicio-card small">
+                        &copy; 2025 Tienda Electrónica. Todos los derechos reservados. | 
+                        <a href="#privacidad" class="text-white-50">Privacidad</a> | 
+                        <a href="#terminos" class="text-white-50">Términos</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
